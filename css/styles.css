@@ -1,0 +1,256 @@
+/* Include padding and borders in each element's width. */
+* {
+  box-sizing: border-box;
+}
+
+/* Keep images within their containers while preserving their proportions. */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+html {
+  background: #061A3F;
+}
+
+body {
+  /* Keep the page centered and allow it to shrink on small screens. */
+  width: 90%;
+  max-width: 960px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 2rem 3.5% 1rem;
+  background: #F1F2F1;
+  color: #061A3F;
+  font: 100% Verdana, Geneva, sans-serif;
+  line-height: 1.75;
+}
+
+h1, h2, h3, h4, p {
+  margin-top: 0;
+}
+
+/* Applies to every h2 heading inside any section.
+   This is the default style for section headings. */
+h1 {
+  margin-bottom: 0.1rem;
+  color: #29398E;
+  font-size: 1.2rem;
+}
+
+/* Applies only to h2 headings inside the header. */
+header h2 {
+  margin-bottom: 0.6rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 4px solid #0BC0EF;
+  color: #061A3F;
+  font: 2.7rem Georgia, "Times New Roman", serif;
+}
+
+.lead {
+  margin-bottom: 1.2rem;
+  font-size: 1.08rem;
+}
+
+/* Removes normal list styling and spacing from the navigation list. */
+nav ul {
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+/* Displays navigation items next to each other. */
+nav li {
+  display: inline-block;
+  margin: 0 1.2rem 0.35rem 0;
+}
+
+/* Sets the normal color and underline color for links. */
+a {
+  color: #29398E;
+  text-decoration-color: #0086FF;
+}
+
+/* Changes the link color when hovered over */
+a:hover, a:focus {
+  color: #0086FF;
+}
+
+/* Highlights the navigation link for the current page. */
+nav a[aria-current="page"] {
+  color: #061A3F;
+  font-weight: bold;
+  text-decoration-thickness: 3px;
+}
+
+/* Adds vertical spacing between page sections. */
+section {
+  margin: 2.2rem 0 2.8rem;
+}
+
+/* Clear each floated image before the next subject begins. */
+section::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+/* Applies to every h3 heading inside any section.
+   This is the default style for section headings. */
+section h3 {
+  margin-bottom: 0.7rem;
+  color: #29398E;
+  font-size: 1.35rem;
+}
+
+/* Applies only to h3 headings inside a section with data-topic="action".
+   This rule overrides the default blue color above and changes it to #0086FF. */
+section[data-topic="action"] h3 {
+  color: #0086FF;
+}
+
+/* Adds spacing below each expandable details section. */
+.paragraph-detail {
+  margin-bottom: 1.1rem;
+}
+
+/* Styles the clickable summary heading inside a details element. */
+.paragraph-detail summary {
+  margin-bottom: 0.35rem;
+  color: #29398E;
+  font-weight: bold;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+/* Removes extra spacing below paragraphs inside the details section. */
+.paragraph-detail p {
+  margin-bottom: 0;
+}
+
+/* Applies to every h4 heading inside any section.
+   This is the default style for section headings. */
+
+h4 {
+  margin-bottom: 0.25rem;
+  color: #29398E;
+  font-size: 1.05rem;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+/* Controls spacing and indentation for ordered and unordered lists. */
+ul, ol {
+  margin-top: 0.35rem;
+  padding-left: 1.7rem;
+}
+
+/* Adds spacing between individual list items. */
+li {
+  margin-bottom: 0.55rem;
+}
+
+/* Narrow screens need enough room for a readable image and caption.
+   When a figure fills the available width, the text flows below it. */
+figure {
+  width: min(100%, max(20rem, 42%));
+  max-width: 430px;
+  margin-top: 0.3rem;
+  margin-bottom: 1rem;
+  margin-inline: 0;
+}
+
+figure.diagram {
+  width: min(100%, max(20rem, 48%));
+  max-width: 520px;
+}
+
+/* Floats an element to the right so text can wrap around it. */
+.flow-right {
+  float: right;
+  margin-left: clamp(0rem, calc((100vw - 375px) / 4), 1.6rem);
+}
+
+/* Floats an element to the left so text can wrap around it. */
+.flow-left {
+  float: left;
+  margin-right: clamp(0rem, calc((100vw - 375px) / 4), 1.6rem);
+}
+
+figure img {
+  display: block;
+  width: 100%;
+}
+
+/* Styles the caption located below an image. */
+figcaption {
+  margin-top: 0.35rem;
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+ /* Gives mark the color yellow */
+mark {
+  background: #FFEB3B;
+  color: #061A3F;
+  font-weight: bold;
+  padding: 0 0.15rem;
+}
+
+/* Gives keyboard commands and code a monospace font. */
+kbd, code {
+  font-family: Consolas, monospace;
+  font-size: 0.93em;
+}
+
+/* Styles keyboard input examples to look like keyboard keys. */
+kbd {
+  padding: 0.08rem 0.25rem;
+  border-bottom: 2px solid #29398E;
+  background: #F1F2F1;
+}
+
+/* The appearance buttons. */
+button {
+  padding: 0.4rem 0.7rem;
+  border: 1px solid #29398E;
+  background: #F1F2F1;
+  color: #29398E;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Changes button colors when hovered over or selected with the keyboard. */
+button:hover, button:focus {
+  background: #0BC0EF;
+  color: #061A3F;
+}
+
+/* Styles elements that use the popover attribute. */
+[popover] {
+  max-width: 340px;
+  padding: 1rem;
+  border: 2px solid #0086FF;
+  background: #F1F2F1;
+  color: #061A3F;
+}
+
+.example-line {
+  font-family: Consolas, monospace;
+  overflow-wrap: anywhere;
+}
+
+.sources {
+  clear: both;
+  padding-top: 0.5rem;
+}
+
+footer {
+  clear: both;
+  margin-top: 2.5rem;
+  padding-top: 0.6rem;
+  border-top: 2px solid #0BC0EF;
+  font-size: 0.85rem;
+}

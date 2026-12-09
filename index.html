@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A student guide to phishing, its common forms, warning signs, and safe responses.">
+    <title>Phishing | Cybersecurity Tips for Students</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="load-data.js" defer></script>
+  </head>
+  <body>
+    <header role="banner" id="top">
+      <h1>Cybersecurity Tips for Students</h1>
+      <h2>Phishing: stop and check the message</h2>
+      <nav role="navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Phishing</a></li>
+          <li><a href="mfa-sim-swapping.html">MFA and SIM swapping</a></li>
+          <li><a href="suspicious-downloads.html">Suspicious links and downloads</a></li>
+          <li><a href="compromise-check.html">Check for compromise</a></li>
+        </ul>
+      </nav>
+    </header>
+<!-- 
+  3 unique Elements
+  - <summary>  https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/summary
+  - <mark>     https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/mark
+  - <acronym>  https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/acronym
+  3 unique Attributes
+  - popover    https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/popover
+  - inert      https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/inert
+  - data-*     https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/data-*
+-->
+
+
+    <main role="main">
+      <article role="article">
+        <section class="student-tip" aria-labelledby="student-tip-title">
+          <h3 id="student-tip-title">Student safety tip</h3>
+          <button type="button" id="load-data">Load data</button>
+          <p id="data-output" role="status"></p>
+        </section>
+
+
+        <!-- data-* attributes store custom information in HTML.
+     They can be used by CSS for styling, JavaScript for behavior,
+     filtering or sorting content, and identifying different types of elements. 
+       
+      The "data-" part tells the browser that this is custom data, and the word after it
+     describes what kind of information is being stored.
+
+     - data- means this is a custom data attribute
+     - topic is the custom name we chose
+     - introduction is the value stored in that attribute
+     
+      The data-topic attribute stores custom information about this section.
+     Here, it identifies this section as the "introduction" topic.
+     JavaScript or CSS can use this value to find or work with the section. -->
+
+        <section data-topic="introduction">
+          <h3>Why phishing deserves your attention</h3>
+          <figure class="flow-right">
+            <img src="images/phishing.png" alt="Illustration of a criminal using a fishing hook to reach personal data on a laptop">
+            <figcaption>A phishing message is bait for your information or your next click.</figcaption>
+          </figure>
+      
+        
+          <!-- Each details element contains one paragraph. Its summary must come first and gives a
+               one or two sentence preview. Users can select the summary to collapse or expand it  -->
+          <details open class="paragraph-detail">
+            <summary>Phishing and spoofing were the FBI's most reported cybercrime complaint category in 2025. This counts reports, not the cause of every breach.</summary>
+            <p>Did you know that phishing and spoofing were the 
+
+               <!-- mark identifies text relevant enough to highlight in context. CSS paints it yellow -->
+              <strong><mark>most reported cybercrime category</mark></strong> 
+
+              <!-- acronym clearly indicate a sequence of characters that compose an acronym 
+               An altnerative to acronym is <abbr> -->
+              in the <acronym title="Federal Bureau of Investigation">FBI</acronym>'s 2025 Internet Crime Complaint Center report? The report recorded 191,561 complaints in that category. That is a count of reports, not proof that every breach started with phishing, but it shows why learning to recognize deceptive messages matters. <a href="https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf">Read the FBI report</a>.</p>
+          </details>
+          <details open class="paragraph-detail">
+            <summary>Phishing uses a trusted identity and an urgent story to get information or a click. School accounts and payments are common themes.</summary>
+            <p>Phishing is a trick in which someone poses as a trusted school, company, classmate, or service. A message may claim that your tuition payment failed, your course account will close, or a package is waiting. The sender wants you to disclose a password, one-time code, or payment information, or to open a link or attachment that leads to malware. According to the <a href="https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams">Federal Trade Commission's phishing guide</a>, scammers often create a believable story and pressure you to act before you check it.</p>
+          </details>
+        </section>
+
+        <section data-topic="types">
+          <h3>Different types of phishing</h3>
+          <figure class="flow-left diagram">
+            <img src="images/types of phishing.png" alt="Diagram naming spear phishing, whaling, business email compromise, clone phishing, vishing, and snowshoeing">
+            <figcaption>The diagram shows several ways an attacker can tailor or deliver a phishing attempt.</figcaption>
+          </figure>
+          <details open class="paragraph-detail">
+            <summary>Targeted messages may impersonate a particular person, leader, or business contact. A copied message can look familiar while hiding a changed link.</summary>
+            <p><strong>Spear phishing</strong> is tailored to a particular person, perhaps using a real class, job, or club name. <strong>Whaling</strong> targets someone with a prominent role, such as a dean or department leader. <acronym title="Business Email Compromise">BEC</acronym> often impersonates a colleague or organization to redirect a payment or request sensitive records. <strong>Clone phishing</strong> copies a legitimate-looking message and changes its link or attachment. These forms differ in who they target, but all depend on misplaced trust. <a href="https://www.cisa.gov/sites/default/files/2024-02/Update%20to%20Phishing%20General%20Security%20Postcard_01.01.2024.pdf">CISA's phishing overview</a> describes several of these types.</p>
+          </details>
+          <details open class="paragraph-detail">
+            <summary>Phishing also arrives by phone or text, and bulk campaigns may be harder to filter. Verify requests through a contact route you found yourself.</summary>
+            <p>The channel can change too. <strong>Vishing</strong> uses a voice call, while <strong>smishing</strong> uses a text message. A caller ID or logo can be faked, so it is not proof of identity. The diagram also names <strong>snowshoeing</strong>, which spreads messages across many senders to make filtering harder. Whether the request arrives by email, phone, or text, use a contact method you found independently rather than the number or link supplied in the message.</p>
+          </details>
+        </section>
+
+        <section data-topic="example">
+          <h3>Read a phishing example carefully</h3>
+          <figure class="flow-right diagram">
+            <img src="images/phishing example.png" alt="Annotated fake PayPal email with a Gmail sender, generic greeting, urgent charge claim, and phone number">
+            <figcaption>In this example, the sender, greeting, urgency, and callback number all deserve scrutiny.</figcaption>
+          </figure>
+          <details open class="paragraph-detail">
+            <summary>This fake PayPal email pairs a familiar logo with a Gmail sender, generic greeting, urgent charge claim, and callback number. Those clues deserve attention.</summary>
+            <p>The example email displays a familiar PayPal logo, but its sender uses a Gmail address rather than an official PayPal address. It says “Dear Customer” instead of using an account-specific greeting, claims a large charge was made, and tells the reader to act within hours. The message then offers a phone number as the way to cancel the charge. The pressure to call is part of the attack: a person answering could ask for account details, a verification code, or a payment.</p>
+          </details>
+          <details open class="paragraph-detail">
+            <summary>Check the real sender and link destination rather than judging by one visual detail. Open a known app or website yourself to verify an account claim.</summary>
+            <p>Do not rely on a logo, an “external email” banner, or one spelling error alone to decide whether a message is real. Check the actual sender address and the full destination of a link. On a desktop computer you can usually hover over a link to preview its destination; on a phone, avoid tapping a suspicious link merely to inspect it. The safest test is to open the service's known website or app yourself and look for the claimed transaction there.</p>
+          </details>
+        </section>
+
+        <!-- data-topic="action" is unique because 
+         CSS uses it to apply a specific color only to this action section's h3 heading. -->
+        <section data-topic="action">
+          <h3>How to protect yourself and respond</h3>
+          <details open class="paragraph-detail">
+            <summary>Pause before opening attachments or sharing codes, and verify with the school or service directly. Report suspicious messages and keep your software and MFA current.</summary>
+            <p><strong><mark>Pause, verify, and report.</mark></strong> Do not open an unexpected attachment or give out a password or one-time code. If a message appears to come from your school, use the campus website or a phone number already listed there. Report suspicious messages with your email provider's report button or to campus IT, then delete them. Security updates and multi-factor authentication add protection if you make a mistake, but they do not replace checking the request itself.</p>
+          </details>
+          <details open class="paragraph-detail">
+            <summary>If you submitted a password or opened a file, secure the account from a trusted device. Run a security scan and contact campus IT when needed.</summary>
+            <p>If you already entered a password into a fake page, go directly to the genuine site on a trusted device, change that password, review recent sign-ins, and sign out of other sessions if the service allows it. Tell campus IT if your school account is involved. If you opened a file, run a security scan as described on the <a href="suspicious-downloads.html">downloads page</a>. The FTC's <a href="https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams">recovery guidance</a> recommends updating security software and scanning if a link or attachment may have installed malware.</p>
+          </details>
+          <details open class="paragraph-detail">
+            <summary>This disabled example imitates an urgent campus-login message. It shows how a deadline can pressure someone into clicking.</summary>
+            <p class="example-line">Illustrative bait: “Campus access expires today —
+            <!-- inert makes this illustrative link and its descendants non-interactive: it cannot
+                 be clicked -->
+            <span inert><a href="https://example.com">verify now</a></span>.”
+          </p>
+          </details>
+          
+          <!-- The button opens the popover whose id is "phishing-reminder".
+          The popover attribute makes the div hidden until it is opened,
+          allowing a temporary message to appear  -->
+          <button type="button" popovertarget="phishing-reminder">Show a quick reminder</button>
+          <div id="phishing-reminder" popover>
+            <div class="popover-text">When a message feels urgent, slow down and check the request before clicking, replying, or sharing information</div>
+          </div>
+        </section>
+
+        <section data-topic="sources" class="sources">
+          <h3>Sources and further reading</h3>
+          <p><a href="https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf">FBI 2025 IC3 Annual Report</a>, <a href="https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams">FTC phishing guide</a>, and <a href="https://www.cisa.gov/sites/default/files/2024-02/Update%20to%20Phishing%20General%20Security%20Postcard_01.01.2024.pdf">CISA phishing overview</a>.</p>
+        </section>
+      </article>
+    </main>
+
+    <footer role="contentinfo"><p>Cybersecurity Tips for Students · <a href="#top">Back to top</a></p></footer>
+  </body>
+</html>
